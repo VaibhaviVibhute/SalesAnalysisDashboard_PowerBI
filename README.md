@@ -1,6 +1,6 @@
 **Sales Analysis Dashboard – PowerBI Project**
 
-<img src="https://github.com/VaibhaviVibhute/SalesAnalysisDashboard_PowerBI/blob/main/Screenshot%202026-12-18%20235409.png" alt="Dashboard Overview" width="800">
+<img src="https://github.com/VaibhaviVibhute/SalesAnalysisDashboard_PowerBI/blob/main/Screenshot%202026-12-18%20235409.png" alt="Dashboard Overview" width="950">
 
 
 
