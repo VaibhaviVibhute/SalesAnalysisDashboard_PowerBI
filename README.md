@@ -57,3 +57,6 @@ Based on the analysis, the business can:
 - Monitor monthly sales trends to support better sales planning.
 - Evaluate profitability to improve pricing and product strategies.
 - Use sales and payment trends to optimize business decisions.
+
+
+<img src="https://github.com/VaibhaviVibhute/SalesAnalysisDashboard_PowerBI/blob/main/Screenshot%202026-12-18%20235409.png" alt="Dashboard Overview" width="700">
