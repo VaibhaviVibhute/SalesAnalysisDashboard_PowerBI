@@ -1,12 +1,15 @@
 **Sales Analysis Dashboard – Project Documentation**
 
 **1. Business Problem**
+
 The business needs a clear understanding of its sales performance across different products, categories, time periods, and sales channels. Without an interactive dashboard, identifying sales trends, monitoring profitability, and comparing performance can be difficult.
 
 **2. Objective**
+
 To develop an interactive Power BI dashboard that helps analyse sales performance, track key business KPIs, identify trends, and support data-driven business decisions.
 
 **3. Dataset**
+
 The dataset contains sales transaction records with information related to:
 - Order/Sales Date
 - Product and Category
@@ -18,6 +21,7 @@ The dataset contains sales transaction records with information related to:
 Include only the columns actually available in your dataset.
 
 **4. Questions Answered**
+
 The dashboard helps answer the following business questions:
 1. What are the total sales, quantity, profit, and profit percentage?
 2. How do sales perform daily and monthly?
@@ -28,9 +32,11 @@ The dashboard helps answer the following business questions:
 7. What are the overall sales and profitability trends?
 
 **5. Final Outcome**
+
 Developed an interactive Power BI dashboard featuring KPI cards, charts, and dynamic slicers to monitor sales performance and analyze business data across multiple dimensions.
 
 **6. Key Insights**
+
 These are the types of insights your dashboard can help identify. Add the actual findings based on your dashboard results.
 - Identified monthly and daily sales performance trends.
 - Highlighted top-performing products and categories.
@@ -39,6 +45,7 @@ These are the types of insights your dashboard can help identify. Add the actual
 - Enabled year-wise and month-wise sales comparisons.
   
 **7. Final Recommendations**
+
 Based on the analysis, the business can:
 - Focus on high-performing products and categories to improve revenue.
 - Review low-performing products and identify improvement opportunities.
