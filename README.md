@@ -1,4 +1,8 @@
-**Sales Analysis Dashboard – Project Documentation**
+**Sales Analysis Dashboard – PowerBI Project**
+
+<img src="https://github.com/VaibhaviVibhute/SalesAnalysisDashboard_PowerBI/blob/main/Screenshot%202026-12-18%20235409.png" alt="Dashboard Overview" width="700">
+
+
 
 **1. Business Problem**
 
@@ -59,4 +63,4 @@ Based on the analysis, the business can:
 - Use sales and payment trends to optimize business decisions.
 
 
-<img src="https://github.com/VaibhaviVibhute/SalesAnalysisDashboard_PowerBI/blob/main/Screenshot%202026-12-18%20235409.png" alt="Dashboard Overview" width="700">
+
