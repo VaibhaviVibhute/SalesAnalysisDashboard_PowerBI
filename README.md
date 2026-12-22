@@ -10,15 +10,7 @@ To develop an interactive Power BI dashboard that helps analyse sales performanc
 
 **3. Dataset**
 
-The dataset contains sales transaction records with information related to:
-- Order/Sales Date
-- Product and Category
-- Sales Amount
-- Quantity
-- Profit and Profit Percentage
-- Sale Type
-- Payment Mode
-Include only the columns actually available in your dataset.
+Sales transaction data containing sales date, product, category, quantity, sales amount, profit, sale type, and payment mode.
 
 **4. Questions Answered**
 
@@ -30,19 +22,32 @@ The dashboard helps answer the following business questions:
 5. Which sale types contribute most to overall sales?
 6. Which payment modes are most commonly used?
 7. What are the overall sales and profitability trends?
+8. What are the daily and monthly sales trends?
+9. Which products and categories perform best?
+10. Which sale types and payment modes contribute most to sales?
 
-**5. Final Outcome**
 
-Developed an interactive Power BI dashboard featuring KPI cards, charts, and dynamic slicers to monitor sales performance and analyze business data across multiple dimensions.
+**5. Tools & Technologies**
+
+- Power BI Desktop
+- Power Query (Data Cleaning & Transformation)
+- DAX (KPI Calculations)
+- Excel (Dataset Preparation)
+
+
+**6. Final Outcome**
+
+Developed an interactive dashboard with KPI cards, bar charts, donut charts, area charts, treemaps, and dynamic slicers.
+
 
 **6. Key Insights**
 
-These are the types of insights your dashboard can help identify. Add the actual findings based on your dashboard results.
 - Identified monthly and daily sales performance trends.
 - Highlighted top-performing products and categories.
 - Evaluated profit contribution across different product categories.
 - Analysed sales distribution by sale type and payment mode.
 - Enabled year-wise and month-wise sales comparisons.
+
   
 **7. Final Recommendations**
 
