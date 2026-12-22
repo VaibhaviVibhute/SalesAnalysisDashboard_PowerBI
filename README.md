@@ -40,7 +40,7 @@ The dashboard helps answer the following business questions:
 Developed an interactive dashboard with KPI cards, bar charts, donut charts, area charts, treemaps, and dynamic slicers.
 
 
-**6. Key Insights**
+**7. Key Insights**
 
 - Identified monthly and daily sales performance trends.
 - Highlighted top-performing products and categories.
