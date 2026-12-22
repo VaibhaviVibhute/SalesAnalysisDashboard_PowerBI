@@ -1,4 +1,5 @@
 **Sales Analysis Dashboard – Project Documentation**
+
 **1. Business Problem**
 The business needs a clear understanding of its sales performance across different products, categories, time periods, and sales channels. Without an interactive dashboard, identifying sales trends, monitoring profitability, and comparing performance can be difficult.
 
