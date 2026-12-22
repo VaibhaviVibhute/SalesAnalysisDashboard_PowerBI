@@ -3,7 +3,7 @@
 The business needs a clear understanding of its sales performance across different products, categories, time periods, and sales channels. Without an interactive dashboard, identifying sales trends, monitoring profitability, and comparing performance can be difficult.
 
 **2. Objective**
-To develop an interactive Power BI dashboard that helps analyze sales performance, track key business KPIs, identify trends, and support data-driven business decisions.
+To develop an interactive Power BI dashboard that helps analyse sales performance, track key business KPIs, identify trends, and support data-driven business decisions.
 
 **3. Dataset**
 The dataset contains sales transaction records with information related to:
@@ -34,7 +34,7 @@ These are the types of insights your dashboard can help identify. Add the actual
 - Identified monthly and daily sales performance trends.
 - Highlighted top-performing products and categories.
 - Evaluated profit contribution across different product categories.
-- Analyzed sales distribution by sale type and payment mode.
+- Analysed sales distribution by sale type and payment mode.
 - Enabled year-wise and month-wise sales comparisons.
   
 **7. Final Recommendations**
